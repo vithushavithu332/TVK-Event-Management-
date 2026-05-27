@@ -1,0 +1,90 @@
+/* GOOGLE FONT */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap');
+
+/* RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* BODY */
+body {
+    font-family: 'Poppins', sans-serif;
+    min-height: 100vh;
+
+    background: linear-gradient(135deg, #0f172a, #1e293b);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* BOX */
+.confirmation {
+    width: 360px;
+    padding: 40px;
+
+    background: rgba(255,255,255,0.05);
+    border: 1px solid rgba(255,255,255,0.1);
+    border-radius: 20px;
+
+    backdrop-filter: blur(10px);
+    box-shadow: 0 15px 40px rgba(0,0,0,0.4);
+
+    text-align: center;
+}
+
+/* TITLE */
+.confirmation h2 {
+    margin-bottom: 20px;
+    color: #facc15;
+}
+
+/* INPUT */
+.confirmation input {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 15px;
+
+    border-radius: 10px;
+    border: 1px solid rgba(255,255,255,0.2);
+
+    background: rgba(255,255,255,0.05);
+    color: #fff;
+
+    outline: none;
+}
+
+/* FOCUS */
+.confirmation input:focus {
+    border-color: #facc15;
+}
+
+/* BUTTON */
+.confirmation button {
+    width: 100%;
+    padding: 12px;
+
+    background: linear-gradient(45deg, #facc15, #f59e0b);
+    color: #000;
+
+    border: none;
+    border-radius: 25px;
+
+    font-weight: 600;
+    cursor: pointer;
+
+    transition: 0.3s;
+}
+
+/* HOVER */
+.confirmation button:hover {
+    transform: scale(1.05);
+}
+
+/* MESSAGE TEXT (optional success text) */
+.confirmation p {
+    margin-top: 15px;
+    color: #cbd5f5;
+    font-size: 14px;
+}

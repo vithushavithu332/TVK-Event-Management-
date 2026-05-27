@@ -1,0 +1,110 @@
+/* GOOGLE FONT */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap');
+
+/* RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* BODY */
+body {
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(135deg, #0f172a, #1e293b);
+    color: #fff;
+}
+
+/* PAGE */
+.cake-page {
+    padding: 60px 20px;
+    text-align: center;
+}
+
+.cake-page h1 {
+    font-size: 36px;
+    color: #facc15;
+    margin-bottom: 40px;
+}
+
+/* GRID */
+.cake-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 25px;
+    max-width: 1200px;
+    margin: auto;
+}
+
+/* CARD */
+.cake-card {
+    background: rgba(255,255,255,0.05);
+    border: 1px solid rgba(255,255,255,0.1);
+
+    border-radius: 20px;
+    overflow: hidden;
+
+    backdrop-filter: blur(10px);
+    box-shadow: 0 15px 40px rgba(0,0,0,0.4);
+
+    transition: 0.3s;
+}
+
+/* HOVER */
+.cake-card:hover {
+    transform: translateY(-10px);
+}
+
+/* IMAGE */
+.cake-card img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+}
+
+/* CONTENT */
+.cake-card .content {
+    padding: 15px;
+    text-align: left;
+}
+
+/* TITLE */
+.cake-card h3 {
+    font-size: 18px;
+    margin-bottom: 5px;
+}
+
+/* PRICE */
+.price {
+    color: #22c55e;
+    font-weight: 600;
+    margin-bottom: 10px;
+}
+
+/* BUTTON */
+.btn {
+    display: block;
+    margin: 15px;
+    padding: 10px;
+    text-align: center;
+
+    background: linear-gradient(45deg, #facc15, #f59e0b);
+    color: #000;
+
+    border-radius: 25px;
+    font-weight: 600;
+    text-decoration: none;
+
+    transition: 0.3s;
+}
+
+.btn:hover {
+    transform: scale(1.05);
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+    .catering-page h1 {
+        font-size: 28px;
+    }
+}

@@ -1,0 +1,156 @@
+/* GOOGLE FONT */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap');
+
+/* RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* BODY */
+body {
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(135deg, #0f172a, #1e293b);
+    color: #e2e8f0;
+}
+
+/* HEADER (GLASS STYLE) */
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 60px;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+
+    background: rgba(255,255,255,0.05);
+    backdrop-filter: blur(10px);
+}
+
+/* LOGO */
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.logo img {
+    width: 45px;
+}
+
+.logo h2 {
+    color: #facc15;
+}
+
+/* NAV */
+nav a {
+    color: #e2e8f0;
+    text-decoration: none;
+    margin-left: 20px;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #facc15;
+}
+
+/* BUTTON */
+.btn {
+    background: linear-gradient(45deg, #facc15, #f59e0b);
+    color: #000;
+    padding: 8px 18px;
+    border-radius: 25px;
+    font-weight: 600;
+}
+
+/* ABOUT PAGE */
+.about-page {
+    padding: 80px 20px;
+    max-width: 1200px;
+    margin: auto;
+    text-align: center;
+}
+
+.about-page h1 {
+    font-size: 42px;
+    color: #facc15;
+    margin-bottom: 20px;
+}
+
+/* INTRO */
+.intro {
+    font-size: 17px;
+    max-width: 750px;
+    margin: 0 auto 50px auto;
+    color: #cbd5f5;
+}
+
+/* GRID */
+.about-content {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 30px;
+}
+
+/* CARD STYLE */
+.about-box {
+    background: rgba(255,255,255,0.05);
+    padding: 30px;
+    border-radius: 15px;
+    text-align: left;
+
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255,255,255,0.1);
+
+    transition: 0.3s;
+}
+
+/* HOVER EFFECT */
+.about-box:hover {
+    transform: translateY(-10px) scale(1.02);
+    box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+}
+
+/* TITLE */
+.about-box h3 {
+    margin-bottom: 12px;
+    color: #facc15;
+}
+
+/* LIST */
+.about-box ul {
+    margin-left: 18px;
+}
+
+.about-box li {
+    margin-bottom: 8px;
+    font-size: 15px;
+    color: #e2e8f0;
+}
+
+/* FOOTER */
+footer {
+    background: #020617;
+    color: #fff;
+    text-align: center;
+    padding: 20px;
+    margin-top: 60px;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+    .header {
+        flex-direction: column;
+        padding: 15px;
+    }
+
+    nav {
+        margin-top: 10px;
+    }
+
+    .about-page h1 {
+        font-size: 30px;
+    }
+}

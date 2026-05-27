@@ -1,0 +1,47 @@
+﻿/* ===== Admin Dashboard ===== */
+.admin-container {
+    padding: 40px;
+    text-align: center;
+}
+
+    .admin-container h1 {
+        margin-bottom: 20px;
+        color: #333;
+    }
+
+.admin-table {
+    width: 100%;
+    border-collapse: collapse;
+    background: #fff;
+    box-shadow: 0 0 15px rgba(0,0,0,0.1);
+}
+
+    .admin-table th,
+    .admin-table td {
+        padding: 12px;
+        border: 1px solid #ddd;
+        font-size: 14px;
+    }
+
+    .admin-table th {
+        background: #222;
+        color: #fff;
+    }
+
+    .admin-table tr:nth-child(even) {
+        background: #f9f9f9;
+    }
+
+    .admin-table select {
+        padding: 5px;
+        border-radius: 4px;
+    }
+
+/* Responsive */
+@media (max-width: 900px) {
+    .admin-table {
+        font-size: 12px;
+        overflow-x: auto;
+        display: block;
+    }
+}
